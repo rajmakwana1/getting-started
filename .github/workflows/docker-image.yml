@@ -22,4 +22,4 @@ jobs:
     - name: Build and push
       run: |
         docker build . --file Dockerfile --tag ${{ secrets.DOCKERHUB_USERNAME }}/dockerdemo:v2
-        docker push ${{ secrets.DOCKERHUB_USERNAME }}/my-image:v1      
+        docker push ${{ secrets.DOCKERHUB_USERNAME }}/dockerdemo:v2      
